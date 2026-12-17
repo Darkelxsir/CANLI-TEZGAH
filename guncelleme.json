@@ -1,0 +1,12 @@
+{
+  "surum": "1.8.0",
+  "zaman": "2026-12-17T22:03:02.483Z",
+  "notlar": [
+    "Bütün ürünler aynı anda canlı satışta görünür",
+    "Sipariş isteği onayı ve stok soruları",
+    "TikTok bağlantısı koparsa kendiliğinden yeniden bağlanır"
+  ],
+  "indirme": "https://github.com/Darkelxsir/CANLI-TEZGAH/releases/download/v1.8.0/CanliTezgah-Kurulum-1.8.0.exe",
+  "sha256": "091c26b5a9c42f59fc189227026b32594de7c49448875fc855c6d52f64e0ee17",
+  "imza": "CH-Qiapg18DkoQ_uQU__7YoxpSChacytLv5Bato-AbY5AZVaY2_AvnasPQrr_ekoVqPg1wXD3hVa2TOqRpqDCw"
+}
